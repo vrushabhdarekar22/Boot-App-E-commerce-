@@ -1,0 +1,8 @@
+.navbar{
+    background-color: rgb(225, 83, 48);
+}
+
+.product:hover{
+    transform: translateY(-4px);
+}
+
